@@ -20,7 +20,7 @@ game's local telemetry stream and displays the current location hierarchy.
 - Internet access during installation.
 
 ## Installation
-1. Download this repository (Code → Download ZIP) and extract it to a permanent folder, e.g. `C:\StarCitizenLocationOverlay`.
+1. Download this repository (**Code → Download ZIP**) and extract it to a permanent folder, e.g. `C:\StarCitizenLocationOverlay`.
 2. Install 64-bit Python 3.12 or newer from https://www.python.org/downloads/. Ensure the Python Launcher is installed.
 3. Double-click `installer.bat`. It creates a virtual environment, installs dependencies, downloads the required telemetry `.proto` files from the official SDK repository, and generates the Python gRPC modules.
 4. In Star Citizen, enable **Game Telemetry** in `Options → Comms, FOIP, VR & Head Tracking`.
@@ -35,10 +35,31 @@ game's local telemetry stream and displays the current location hierarchy.
 - Each user must configure their own passphrase on their own computer.
 
 ## Troubleshooting
-- If no location appears, verify that Game Telemetry is enabled and that the passphrase is correct.
-- If the overlay does not appear over the game, use Borderless mode.
+
+### No location appears
+- Verify that Game Telemetry is enabled in Star Citizen.
+- Check that the passphrase entered during setup is the correct Game Telemetry Passphrase.
+- Make sure Star Citizen is running in **Borderless** mode.
+
+### The wrong passphrase was entered
+If when entering your passphrase, "Telemetry error: UNAUTHENTICATED: Missing or wrong telemetry passphrase. Send 'authorization: Bearer <passphrase>'." appears, it means
+you accidentally entered an incorrect passphrase, the overlay may fail to authenticate with the telemetry service.
+
+1. Close the overlay monitor window (or press `Ctrl+C` in its console).
+2. Open the project folder and enable **View → Show → Hidden items** in Windows File Explorer.
+3. Delete the hidden file named `.telemetry_passphrase`.
+4. Double-click `configurer_passphrase.bat`.
+5. Enter the correct Game Telemetry Passphrase. The input is hidden while typing.
+6. Start the project again with `DEMARRER_OVERLAY.bat`.
+
+The passphrase is stored locally and encrypted for the current Windows account using Windows DPAPI. Do not send it to anyone or publish it.
+
+### The overlay does not appear over the game
+- Use **Borderless** window mode.
+
+### The monitor reports an error
 - Run `diagnostic_surveillance.bat` to inspect monitor output.
-- Re-run `installer.bat` after deleting `.venv` if dependencies or generated telemetry modules become damaged.
+- If dependencies or generated telemetry modules are damaged, close the monitor, delete `.venv`, and run `installer.bat` again.
 
 ## Third-party components
 Telemetry protocol definitions are downloaded during installation from:
@@ -48,4 +69,6 @@ Python dependencies include gRPC, Protocol Buffers, and PySide6. See their respe
 
 See `LICENSE-NOTICE.txt` for distribution and trademark notes.
 
-Made by Gabi with Chatgpt
+---
+
+**Made by Gabi with ChatGPT**
