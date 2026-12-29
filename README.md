@@ -47,3 +47,5 @@ https://github.com/cig-oss/starcitizen-sdk
 Python dependencies include gRPC, Protocol Buffers, and PySide6. See their respective project pages and licenses.
 
 See `LICENSE-NOTICE.txt` for distribution and trademark notes.
+
+Made by Gabi with Chatgpt
