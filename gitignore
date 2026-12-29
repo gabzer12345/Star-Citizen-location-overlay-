@@ -1,0 +1,29 @@
+# Secrets and local credentials
+.telemetry_passphrase
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local generated audio asset
+.overlay_typing_reference.wav
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.spec
