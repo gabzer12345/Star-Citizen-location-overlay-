@@ -1,0 +1,10 @@
+# Distribution and trademark notice
+
+This is an unofficial community-made tool. Star Citizen, Squadron 42, and related names and trademarks belong to Cloud Imperium Games.
+
+The installer downloads telemetry Protocol Buffer definitions from the official `cig-oss/starcitizen-sdk` repository:
+https://github.com/cig-oss/starcitizen-sdk
+
+Users and distributors must comply with the SDK's applicable license terms and the licenses of all third-party dependencies. This notice does not replace or override those licenses.
+
+No affiliation with or endorsement by Cloud Imperium Games is implied.

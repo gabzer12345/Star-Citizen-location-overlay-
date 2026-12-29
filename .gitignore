@@ -1,0 +1,25 @@
+# Secrets
+.telemetry_passphrase
+.env
+.env.*
+
+# Python environments and cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Runtime-generated audio
+.overlay_typing_reference.wav
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
